@@ -1,7 +1,7 @@
 # Velora Drive + OfflineTune Car
 
 <p align="center">
-  <a href="https://github.com/aceIHeiI/OfflineTune/releases/latest"><img src="https://img.shields.io/badge/Tel%C3%A9fono-OfflineTune%20Car%202.4.9-7c6ff7?style=for-the-badge" alt="Descargar OfflineTune Car 2.4.9"></a>
+  <a href="https://github.com/aceIHeiI/OfflineTune/releases/latest"><img src="https://img.shields.io/badge/Tel%C3%A9fono-OfflineTune%20Car%202.4.10-7c6ff7?style=for-the-badge" alt="Descargar OfflineTune Car 2.4.10"></a>
   <a href="https://github.com/aceIHeiI/VeloraDrive/releases/latest"><img src="https://img.shields.io/badge/Est%C3%A9reo-Velora%20Drive-00bcd4?style=for-the-badge" alt="Descargar Velora Drive"></a>
   <a href="https://ko-fi.com/iheii"><img src="https://img.shields.io/badge/Apoyar-Ko--fi-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 </p>
@@ -20,7 +20,7 @@ Tu música y tus videos de YouTube, del teléfono al **estéreo Android del coch
 
 | Dónde se instala | Archivo | Peso | De dónde |
 |---|---|---|---|
-| En el **teléfono** | `OfflineTune-Car-v2.4.9.apk` | unos 5.4 MB | [Releases de OfflineTune](https://github.com/aceIHeiI/OfflineTune/releases/latest) |
+| En el **teléfono** | `OfflineTune-Car-v2.4.10.apk` | unos 5.4 MB | [Releases de OfflineTune](https://github.com/aceIHeiI/OfflineTune/releases/latest) |
 | En el **estéreo** | `VeloraDrive-1.0.3.apk` | unos 2 MB | [Releases de Velora Drive](https://github.com/aceIHeiI/VeloraDrive/releases/latest) |
 
 > ℹ️ El **video sobre Android Auto** necesita **las dos juntas**: OfflineTune Car y Velora Drive. La app OfflineTune estándar, sola, **no** lo hace.
